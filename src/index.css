@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --km-bg: #FAF7F2;
+    --km-surface: #FFFFFF;
+    --km-surface-muted: #F3ECE2;
+    --km-border: #E5DDD2;
+    --km-border-strong: #D0C3B4;
+    --km-ink: #231F1D;
+    --km-ink-muted: #5C524A;
+    --km-wood: #6B4423;
+    --km-wood-dark: #4A2E17;
+    --km-amber: #D97706;
+    --km-amber-hover: #B45309;
+    --km-amber-soft: #FEF3C7;
+  }
+
+  html {
+    background-color: var(--km-bg);
+    color: var(--km-ink);
+    font-family: "DM Sans", "Noto Sans Sinhala", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", "Noto Sans Sinhala", "Noto Sans Tamil", system-ui, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+/* Safe area padding for mobile bottom navigation */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean workshop print stylesheet for Cut Lists, Technical Drawings & LKR Quotations */
+.print-only {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-surface {
+    border: 1px solid #D4D4D4 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

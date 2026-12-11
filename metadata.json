@@ -1,0 +1,6 @@
+{
+  "name": "Woodify",
+  "description": "Your Everyday Carpentry Companion — offline-first measurement toolkit, material estimator, cut list generator, project manager, and LKR cost calculator for carpenters and workshops.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
