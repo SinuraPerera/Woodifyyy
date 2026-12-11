@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#231F1D" />
+  <rect x="36" y="36" width="440" height="440" rx="84" fill="#2E2724" stroke="#6B4423" stroke-width="8" />
+  <!-- Carpenter Square (Try Square) -->
+  <path d="M136 124H376V192H204V388H136V124Z" fill="#D97706" />
+  <path d="M136 124H204V388H136V124Z" fill="#B45309" />
+  <!-- Precision ruler tick marks -->
+  <g stroke="#FAF7F2" stroke-width="6" stroke-linecap="round">
+    <line x1="232" y1="124" x2="232" y2="146" />
+    <line x1="268" y1="124" x2="268" y2="154" />
+    <line x1="304" y1="124" x2="304" y2="146" />
+    <line x1="340" y1="124" x2="340" y2="154" />
+    <line x1="136" y1="224" x2="158" y2="224" />
+    <line x1="136" y1="264" x2="166" y2="264" />
+    <line x1="136" y1="304" x2="158" y2="304" />
+    <line x1="136" y1="344" x2="166" y2="344" />
+  </g>
+  <!-- Joinery wood grain accent line -->
+  <path d="M244 252L364 372" stroke="#FAF7F2" stroke-width="18" stroke-linecap="round" />
+  <circle cx="364" cy="372" r="18" fill="#D97706" />
+</svg>
